@@ -16,9 +16,15 @@
 <br></br>
 # Git Status
 <br></br>
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ron7978&show_icons=true&theme=radical)
+<p align="center">
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Ron7978&show_icons=true&theme=radical"
+       alt="GitHub Stats" />
+</p>
 <br></br>
-![Visitors](https://komarev.com/ghpvc/?username=Ron7978&label=Profile%20views&color=0e75b6&style=for-the-badge)
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Ron7978&label=Profile%20views&color=0e75b6&style=for-the-badge"
+       alt="Profile Views" />
+</p>
 
 
 
