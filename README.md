@@ -1,45 +1,81 @@
-# Hi, I'm Rounak Bhattacharya 👋
-<br></br>
-<div align=center>
-  <img src="./Banner GitHub.png" alt="Welcome Banner" title="Welcome Banner">
+<div align="center">
+  <img src="./Banner GitHub.png" alt="Rounak Bhattacharya — Software Developer" width="100%">
 </div>
-<br></br>
 
-• I am a passionate **Software Engineer** with over **2 years of experience** specializing in building and optimizing **web applications** and **RESTful APIs**. I excel in **troubleshooting**, **debugging**, and **automating workflows** to deliver **user-focused**, **secure**, and **scalable solutions**. My technical expertise spans **C#**, **ASP.NET MVC**, **Angular**, **JavaScript**, and **SQL**, with a foundation in **data structures**, **algorithms**, and **object-oriented design**.
+# Hi, I'm Rounak <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30">
 
-• Professionally, I enjoy crafting **efficient** and **maintainable code**, enhancing **system performance**, and resolving **complex production issues** that deliver real value to users. I thrive in **collaborative environments** and am always eager to learn new technologies and enhance my skills.
+**Software Developer** · **Bengaluru, India**
 
-• You can check out my professional journey on LinkedIn and explore my work here on GitHub.
+I build practical, user-focused applications and APIs with a strong foundation in software engineering, debugging, and performance optimization.
 
-• Outside of coding, I enjoy exploring new **tech trends**, working on **personal projects**, and indulging in hobbies that keep my **creativity flowing**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rounak-bhattacharya-7237681b3/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ron7978)
+[![Profile Views](https://komarev.com/ghpvc/?username=Ron7978&label=PROFILE+VIEWS&color=6C63FF&style=for-the-badge)](https://github.com/Ron7978)
 
-<br></br>
-# Git Status
-<br></br>
-<p align="center">
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Ron7978&show_icons=true&theme=radical"
-       alt="GitHub Stats" />
-</p>
-<br></br>
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Ron7978&label=Profile%20views&color=0e75b6&style=for-the-badge"
-       alt="Profile Views" />
-</p>
+---
 
+## Developer Snapshot
 
+```text
+const rounak = {
+  role: "Software Developer",
+  location: "Bengaluru, India",
+  primaryLanguages: ["C#", "TypeScript", "JavaScript", "Python", "SQL"],
+  focus: ["Web applications", "REST APIs", "Scalable systems"],
+  mindset: ["Debug deeply", "Automate thoughtfully", "Ship reliably"],
+  learning: "Building better software every day",
+};
+```
 
-# Skills
-![AngularJS](https://img.shields.io/badge/AngularJS-E23237?style=for-the-badge&logo=angularjs&logoColor=white)
+## Tech Stack
+
+### Core
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Technical Support](https://img.shields.io/badge/Technical%20Support-28A745?style=for-the-badge&logo=googlechat&logoColor=white)
-![Troubleshooting](https://img.shields.io/badge/Troubleshooting-FF9800?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
-![Incident Management](https://img.shields.io/badge/Incident%20Management-9C27B0?style=for-the-badge&logo=opsgenie&logoColor=white)
+
+### Tools & Workflow
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-# Contact Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rounak-bhattacharya-7237681b3/) 
+---
+
+## Featured Work
+
+| Project | Stack | What it explores |
+| :--- | :--- | :--- |
+| [Final-Project-ASP.NET](https://github.com/Ron7978/Final-Project-ASP.NET) | C#, ASP.NET | Full-stack application development |
+| [Final-Project-Angular](https://github.com/Ron7978/Final-Project-Angular) | Angular, TypeScript | Modern frontend architecture |
+| [Support_Ticket_API](https://github.com/Ron7978/Support_Ticket_API) | JavaScript | API design and support workflows |
+| [HighRadius_AI_ML](https://github.com/Ron7978/HighRadius_AI_ML) | Python, Jupyter | Machine learning and data analysis |
+| [IVY_SQL](https://github.com/Ron7978/IVY_SQL) | SQL, C# | Database design and application integration |
+
+---
+
+## GitHub Activity
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ron7978&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="Rounak's GitHub stats">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ron7978&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages">
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Ron7978&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+</div>
+
+---
+
+<div align="center">
+  <strong>Always learning. Always building. Always improving.</strong>
+</div>
