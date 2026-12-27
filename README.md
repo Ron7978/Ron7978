@@ -66,12 +66,28 @@ const rounak = {
 ## GitHub Activity
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ron7978&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github&cache_seconds=86400" alt="Rounak's GitHub stats">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ron7978&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Top languages">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Ron7978&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github"
+    alt="Rounak's GitHub Statistics"
+    width="49%"
+    height="180"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ron7978&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Rounak's Most Used Languages"
+    width="49%"
+    height="180"
+  />
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Ron7978&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+  <img
+    src="https://streak-stats.demolab.com?user=Ron7978&theme=tokyonight&hide_border=true"
+    alt="Rounak's GitHub Contribution Streak"
+    width="75%"
+  />
 </div>
 
 ---
