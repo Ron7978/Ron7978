@@ -84,7 +84,7 @@ const rounak = {
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com?user=Ron7978&theme=tokyonight&hide_border=true"
+    src="./profile/streak.svg"
     alt="Rounak's GitHub Contribution Streak"
     width="75%"
   />
